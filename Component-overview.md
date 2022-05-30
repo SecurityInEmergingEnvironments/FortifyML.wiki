@@ -1,3 +1,8 @@
+### Data flow
+<p align="center">
+  <img src="https://github.com/SecurityInEmergingEnvironments/Recommender-Tool/blob/master/Rec-tool-backend-data-flow.png">
+</p>
+
 ### Driver
 This is the main method. It only requires the path to the user setting JSON file, which includes the path to the input data along with constraints and additional metrics.
 Driver instance works in the following steps:
